@@ -1,18 +1,43 @@
-# 💫 About Me:
-**Hi there, I'm Tamanna! 👋**<br><br>I'm a B.Sc. Computer Science student currently in my 3rd semester at Hochschule Karlsruhe (HKA). I'm passionate about AI, software development, and exploring how technology can be used to build useful and interesting applications.<br><br>**💻 What I'm currently working on:**<br><br>* Software Development: Building projects and strengthening my skills in Java, C, and Python, with a focus on object-oriented programming and problem-solving.<br>* AI & Machine Learning: Exploring Artificial Intelligence, machine learning, and modern AI technologies, and learning how they can be integrated into real-world applications.<br>* Projects: Check out my repositories to see some of my university projects, programming exercises, and personal projects as I continue developing my skills.<br><br>**💻 Tech Stack:**<br><br>* Languages: Java, C, Python<br>* Concepts: Object-Oriented Programming, Algorithms & Data Structures<br>* Currently Exploring: AI, Machine Learning, LLMs & AI-powered applications<br><br>**🌟 Outside of coding:**<br><br>When I'm not studying or working on a project, you can usually find me:<br><br>* 🏸 Playing badminton<br>* 🏐 Playing volleyball<br>* 🎸 Getting back into playing guitar<br>* ✈️ Traveling and exploring new places
+<div align="center">
+<img src="assets/header.svg" width="100%" alt="Tamanna Choudhry, Computer Science student @ HKA">
 
+<a href="https://tamannachoudhry.github.io/projects/"><img src="https://img.shields.io/badge/Website-b83266?style=for-the-badge" alt="Website"></a> <a href="https://www.linkedin.com/in/tamanna-choudhry-9bb749373"><img src="https://img.shields.io/badge/LinkedIn-b83266?style=for-the-badge" alt="LinkedIn"></a>
+</div>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/tamanna-choudhry-9bb749373) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tamanna.choudhry@gmail.com) 
+## About me
 
-# 💻 Tech Stack:
-![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=flat-square&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=flat-square&logo=windows-terminal&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=flat-square&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat-square&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=tamannachoudhry&theme=dracula&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=tamannachoudhry&theme=dracula&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=tamannachoudhry&theme=dracula&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<img src="assets/about.svg" width="100%" alt="degree: B.Sc. Computer Science. University: Hochschule Karlsruhe (HKA), semester 3. Code: Java, C and Python, object-oriented programming, algorithms and data structures. Learning: machine learning, language models and how to build with them. Speaks: German, Hindi, English, a little French.">
 
----
-[![](https://komarev.com/ghpvc/?username=tamannachoudhry&icon=0&color=0)](https://visitcount.itsvg.in)
+## Tech stack
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<div align="center">
+<table>
+<tr>
+<td align="center" width="150"><img src="assets/openjdk.svg" width="52" alt=""><br><b>Java</b></td>
+<td align="center" width="150"><img src="assets/c.svg" width="52" alt=""><br><b>C</b></td>
+<td align="center" width="150"><img src="assets/python.svg" width="52" alt=""><br><b>Python</b></td>
+<td align="center" width="150"><img src="assets/html5.svg" width="52" alt=""><br><b>HTML5</b></td>
+</tr>
+<tr>
+<td align="center" width="150"><img src="assets/git.svg" width="52" alt=""><br><b>Git</b></td>
+<td align="center" width="150"><img src="assets/powershell.svg" width="52" alt=""><br><b>PowerShell</b></td>
+<td align="center" width="150"><img src="assets/figma.svg" width="52" alt=""><br><b>Figma</b></td>
+<td align="center" width="150"><img src="assets/canva.svg" width="52" alt=""><br><b>Canva</b></td>
+</tr>
+</table>
+</div>
+
+## Beyond the code
+
+<div align="center">
+<table>
+<tr>
+<td align="center" width="150"><img src="assets/badminton.svg" width="64" alt=""><br><b>Badminton</b> </td>
+<td align="center" width="150"><img src="assets/volleyball.svg" width="64" alt=""><br><b>Volleyball</b> </td>
+<td align="center" width="150"><img src="assets/guitar.svg" width="64" alt=""><br><b>Guitar</b> </td>
+<td align="center" width="150"><img src="assets/travel.svg" width="64" alt=""><br><b>Travelling</b> </td>
+</tr>
+</table>
+</div>
+
+<img src="assets/footer.svg" width="100%" alt="">
